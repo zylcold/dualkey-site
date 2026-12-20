@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f7fa">
+  <meta name="theme-color" content="#f8f7fb">
   <title>双键 — 双拼，顺手成习惯。</title>
-  <meta name="description" content="认识双键：为 iPhone 而设计的双拼键盘。小鹤、微软、搜狗双拼，离线输入、个性皮肤与趣味练习。">
+  <meta name="description" content="认识双键：为 iPhone 而设计的双拼与全拼键盘。支持小鹤、微软、搜狗双拼与普通全拼，离线词库与错码恢复、流光玻璃皮肤、三档布局密度与趣味练习。">
   <meta property="og:title" content="双键 — 双拼，顺手成习惯。">
   <meta property="og:description" content="两个键，一整个表达。认识你的下一款双拼键盘。">
   <meta property="og:type" content="website">
@@ -21,7 +21,12 @@
   <header class="site-header">
     <nav class="nav wrap" aria-label="主导航">
       <a class="brand" href="#" aria-label="双键首页"><span class="brand-symbol" aria-hidden="true"><i>U</i><i>L</i></span><span>双键</span></a>
-      <div class="nav-links"><a href="#input">双拼输入</a><a href="#style">个性皮肤</a><a href="#practice">趣味练习</a></div>
+      <div class="nav-links">
+        <a href="#input">双拼输入</a>
+        <a href="#style">个性皮肤</a>
+        <a href="#settings">方案设置</a>
+        <a href="#practice">趣味练习</a>
+      </div>
       <a class="nav-cta" href="https://apps.apple.com/cn/app/%E5%8F%8C%E9%94%AE-%E5%8F%8C%E6%8B%BC%E5%A5%BD%E4%B8%8A%E6%89%8B/id6803302251" target="_blank" rel="noopener noreferrer" aria-label="在 App Store 下载双键（新窗口）">下载 <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
@@ -32,61 +37,278 @@
         <p class="eyebrow hero-eyebrow"><span class="tiny-key" aria-hidden="true">双</span> 为 iPhone 而设计的双拼键盘</p>
         <h1 id="hero-title">双拼，<br><span>顺手成习惯。</span></h1>
         <p class="hero-intro">让每一次输入，<br class="mobile-only">更有自己的风格。</p>
-        <div class="hero-actions"><a class="button button-dark" href="https://apps.apple.com/cn/app/%E5%8F%8C%E9%94%AE-%E5%8F%8C%E6%8B%BC%E5%A5%BD%E4%B8%8A%E6%89%8B/id6803302251" target="_blank" rel="noopener noreferrer">App Store 下载 <span aria-hidden="true">↗</span></a><button class="text-button" data-film>观看影片 <span class="play-small" aria-hidden="true">▶</span></button></div>
+        <div class="hero-actions">
+          <a class="button button-dark" href="https://apps.apple.com/cn/app/%E5%8F%8C%E9%94%AE-%E5%8F%8C%E6%8B%BC%E5%A5%BD%E4%B8%8A%E6%89%8B/id6803302251" target="_blank" rel="noopener noreferrer">App Store 下载 <span aria-hidden="true">↗</span></a>
+          <button class="text-button" type="button" data-film>观看影片 <span class="play-small" aria-hidden="true">▶</span></button>
+        </div>
       </div>
-      <div class="hero-art" aria-hidden="true"><div class="hero-halo"></div><img src="./assets/keycaps.webp" alt="" width="1536" height="1024" fetchpriority="high"><span class="art-caption">两个键，一次心意。</span></div>
-      <div class="hero-bottom wrap"><span>双键 <em>DUALKEY</em></span><p>日常输入，从容一点。</p><a href="#input" class="scroll-cue" aria-label="继续探索">↓</a></div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-halo"></div>
+        <img src="./assets/keycaps.webp" alt="" width="1400" height="933" fetchpriority="high">
+        <span class="art-caption">两个键，一次心意。</span>
+      </div>
+      <div class="hero-bottom wrap">
+        <span>双键 <em>DUALKEY</em></span>
+        <p>日常输入，从容一点。</p>
+        <a href="#input" class="scroll-cue" aria-label="继续探索">↓</a>
+      </div>
     </section>
 
     <section id="input" class="input-section section-dark">
       <div class="wrap">
-        <div class="section-heading reveal"><p class="eyebrow">落键之间，化繁为简</p><h2>两个键。<br><span>一整个表达。</span></h2><p class="section-intro">把声母和韵母，交给两个熟悉的位置。<br>有键位提示陪伴，双拼也能慢慢顺手。</p></div>
-        <div class="input-demo reveal" aria-label="小鹤双拼原理演示">
-          <div class="demo-top"><span>小鹤双拼 · 原理演示</span><div class="word-switch" role="group" aria-label="选择演示汉字"><button class="active" data-word="0" aria-pressed="true">双</button><button data-word="1" aria-pressed="false">拼</button><button data-word="2" aria-pressed="false">键</button></div></div>
-          <div class="demo-flow"><div class="demo-key" id="first-key"><b>U</b><span>sh</span><small>声母</small></div><span class="demo-plus" aria-hidden="true">+</span><div class="demo-key" id="second-key"><b>L</b><span>uang</span><small>韵母</small></div><span class="demo-equals" aria-hidden="true">→</span><div class="demo-result" aria-live="polite"><b id="result-char">双</b><span id="result-pinyin">shuāng</span></div></div>
-          <div class="demo-bottom"><p id="demo-description">sh + uang，一声「双」。</p><button id="replay-demo" class="text-button light">再演示一次 <span aria-hidden="true">↻</span></button></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">落键之间，化繁为简</p>
+          <h2>两个键。<br><span>一整个表达。</span></h2>
+          <p class="section-intro">把声母和韵母，交给两个熟悉的位置。<br>有键位提示陪伴，双拼也能慢慢顺手。</p>
         </div>
-        <div class="input-details reveal"><div><strong>熟悉的布局</strong><p>QWERTY 键盘，上手有迹可循。</p></div><div><strong>直观的提示</strong><p>声母、韵母映射，就在键位上。</p></div><div><strong>习惯的方案</strong><p>小鹤、微软、搜狗，自在选择。</p></div></div>
+
+        <div class="input-demo reveal" aria-label="小鹤双拼原理演示">
+          <div class="demo-top">
+            <span>小鹤双拼 · 原理演示</span>
+            <div class="word-switch" role="group" aria-label="选择演示汉字">
+              <button class="active" type="button" data-word="0" aria-pressed="true">双</button>
+              <button type="button" data-word="1" aria-pressed="false">拼</button>
+              <button type="button" data-word="2" aria-pressed="false">键</button>
+            </div>
+          </div>
+          <div class="demo-flow">
+            <div class="demo-key" id="first-key"><b>U</b><span>sh</span><small>声母</small></div>
+            <span class="demo-plus" aria-hidden="true">+</span>
+            <div class="demo-key" id="second-key"><b>L</b><span>uang</span><small>韵母</small></div>
+            <span class="demo-equals" aria-hidden="true">→</span>
+            <div class="demo-result" aria-live="polite"><b id="result-char">双</b><span id="result-pinyin">shuāng</span></div>
+          </div>
+          <div class="demo-bottom">
+            <p id="demo-description">sh + uang，一声「双」。</p>
+            <button id="replay-demo" class="text-button light" type="button">再演示一次 <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+
+        <div class="host-showcase reveal" aria-label="真实系统键盘场景展示">
+          <div class="host-copy">
+            <p class="eyebrow host-eyebrow">真实系统键盘 · 备忘录实拍</p>
+            <h3>落在日常输入框里，<br><span>细节都刚好顺手。</span></h3>
+            <div class="scene-tabs" role="group" aria-label="切换系统键盘实拍场景">
+              <button class="scene-tab active" type="button" data-scene="daily" aria-pressed="true">日常输入</button>
+              <button class="scene-tab" type="button" data-scene="typo" aria-pressed="false">错码恢复</button>
+            </div>
+            <p class="scene-summary" id="scene-summary" aria-live="polite">输入 <code>nihao</code> 时，首选词独立高亮，候选栏顺手给出 Emoji 与右侧展开按钮，26 键支持上滑输入数字与符号。</p>
+            <ul class="scene-points" id="scene-points">
+              <li><strong>首选高亮与右侧「更多」</strong><span>候选焦点一眼可见，右侧展开按钮随手翻页。</span></li>
+              <li><strong>Emoji 候选直达</strong><span>常用词自动匹配表情候选，不必反复切换面板。</span></li>
+              <li><strong>26 键上滑符号</strong><span>数字与常用标点留在键帽上方，轻滑即出。</span></li>
+            </ul>
+          </div>
+          <div class="host-device">
+            <div class="device-glow" aria-hidden="true"></div>
+            <div class="host-phone">
+              <img id="scene-image" src="./assets/host-input-glass.webp" alt="双键 v1.9 流光玻璃键盘在备忘录中输入 nihao 的真机实拍，展示首选你好高亮、Emoji 候选、右侧展开按钮与 26 键上滑符号" width="640" height="1392" loading="lazy">
+            </div>
+            <span class="device-caption" id="scene-caption">iPhone 真机实拍 · 流光玻璃（浅色）</span>
+          </div>
+        </div>
+
+        <div class="input-details reveal">
+          <div><strong>双拼与全拼皆宜</strong><p>小鹤、微软、搜狗双拼与普通全拼，随时按习惯切换。</p></div>
+          <div><strong>离线词库与错码恢复</strong><p>本地词库、上下文联想与错码回溯，少回删一次。</p></div>
+          <div><strong>直观的键位提示</strong><p>声母、韵母映射与上滑符号就在键帽上，上手有迹可循。</p></div>
+        </div>
       </div>
     </section>
 
-    <section id="style" class="style-section" data-theme="purple">
+    <section id="style" class="style-section" data-theme="glass">
       <div class="wrap style-layout">
-        <div class="style-copy reveal"><p class="eyebrow">一眼喜欢，每天相伴</p><h2>你的键盘。<br><span>你的风格。</span></h2><p class="section-intro">沉静一点，清新一点，<br>或是让每一次落键，都有机械的质感。<br>总有一套，刚好是你。</p>
-          <div class="swatches" role="group" aria-label="切换键盘皮肤"><button class="swatch purple selected" data-skin="purple" aria-label="蓝色键盘" aria-pressed="true"><span></span></button><button class="swatch forest" data-skin="forest" aria-label="绿色键盘" aria-pressed="false"><span></span></button><button class="swatch mechanical" data-skin="mechanical" aria-label="机械键盘" aria-pressed="false"><span></span></button><button class="swatch outline" data-skin="outline" aria-label="绿色描边键盘" aria-pressed="false"><span></span></button><button class="swatch classic" data-skin="classic" aria-label="黑白极简键盘" aria-pressed="false"><span></span></button></div>
-          <p class="skin-name" id="skin-name" aria-live="polite">暮蓝 <span>安静，也很有存在感。</span></p>
+        <div class="style-copy reveal">
+          <p class="eyebrow">一眼喜欢，每天相伴</p>
+          <h2>你的键盘。<br><span>你的风格。</span></h2>
+          <p class="section-intro">通透的流光玻璃，沉静的夜航与森境，<br>或是自带立体手感的机械橙。<br>点选色卡，找到刚好合拍的那一套。</p>
+          <div class="swatches" role="group" aria-label="切换键盘皮肤">
+            <button class="swatch glass selected" type="button" data-skin="glass" aria-label="流光玻璃键盘" aria-pressed="true"><span></span></button>
+            <button class="swatch night" type="button" data-skin="night" aria-label="夜航键盘" aria-pressed="false"><span></span></button>
+            <button class="swatch cyber" type="button" data-skin="cyber" aria-label="赛博霓虹键盘" aria-pressed="false"><span></span></button>
+            <button class="swatch forest" type="button" data-skin="forest" aria-label="森境键盘" aria-pressed="false"><span></span></button>
+            <button class="swatch mechanical" type="button" data-skin="mechanical" aria-label="机械橙经典键盘" aria-pressed="false"><span></span></button>
+            <button class="swatch classic" type="button" data-skin="classic" aria-label="黑白极简经典键盘" aria-pressed="false"><span></span></button>
+          </div>
+          <div class="skin-meta" aria-live="polite">
+            <div class="skin-title-row">
+              <strong id="skin-title">流光玻璃</strong>
+              <span class="skin-badge" id="skin-badge">主推皮肤 · 浅／深色随系统</span>
+            </div>
+            <p class="skin-caption" id="skin-caption">通透磨砂与细腻高光，融入 iOS 系统质感。</p>
+          </div>
         </div>
-        <div class="keyboard-stage reveal"><div class="keyboard-aura"></div><img id="skin-image" src="./assets/keyboard-purple.webp" alt="双键蓝色皮肤的真实键盘界面" width="588" height="530" loading="lazy"><span class="stage-caption">点选颜色，找到你的那一款。</span></div>
+
+        <div class="keyboard-stage reveal">
+          <div class="keyboard-aura" aria-hidden="true"></div>
+          <div class="keyboard-deck" id="keyboard-deck">
+            <button class="deck-card deck-back deck-back-top" type="button" data-deck-slot="top" data-target-skin="night" aria-label="切换到夜航皮肤">
+              <img id="deck-top-image" src="./assets/keyboard-night.webp" alt="双键夜航皮肤实拍预览" width="960" height="732" loading="lazy">
+            </button>
+            <button class="deck-card deck-back deck-back-bottom" type="button" data-deck-slot="bottom" data-target-skin="mechanical" aria-label="切换到机械橙皮肤">
+              <img id="deck-bottom-image" src="./assets/keyboard-mechanical.webp" alt="双键机械橙经典皮肤实拍预览" width="588" height="530" loading="lazy">
+            </button>
+            <div class="deck-card deck-front" id="deck-front">
+              <img id="skin-image" src="./assets/keyboard-glass.webp" alt="双键流光玻璃浅色皮肤的真实键盘界面，展示透明磨砂键帽、首选高亮与 26 键上滑符号" width="960" height="732" loading="lazy">
+            </div>
+          </div>
+          <span class="stage-caption">点选色卡或后方叠放键盘，近距离对比键帽材质。</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="settings" class="settings-section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">顺手，来自恰到好处的定制</p>
+          <h2>从方案到密度，<br><span>都按你的手感来。</span></h2>
+          <p class="section-intro">不堆砌多余开关，把真正影响日常打字节奏的选项留在最顺手的地方。</p>
+        </div>
+
+        <div class="settings-grid">
+          <article class="settings-card reveal">
+            <div class="settings-copy">
+              <span class="card-eyebrow">输入方案与外观</span>
+              <h3>双拼与全拼，<br><span>随时自在切换。</span></h3>
+              <p>内置小鹤双拼、微软双拼、搜狗双拼与普通全拼。刚练习双拼时，也可以随时切回熟悉的全拼节奏。</p>
+              <div class="pill-list" aria-label="支持的输入方案">
+                <span>小鹤双拼</span><span>微软双拼</span><span>搜狗双拼</span><span>普通全拼</span>
+              </div>
+            </div>
+            <div class="settings-phone">
+              <img src="./assets/settings-schemes.webp" alt="双键 v1.9 设置页实拍，展示小鹤双拼、微软双拼、搜狗双拼与普通全拼选项及外观入口" width="640" height="1392" loading="lazy">
+            </div>
+          </article>
+
+          <article class="settings-card settings-card-accent reveal">
+            <div class="settings-copy">
+              <span class="card-eyebrow">布局密度与实时预览</span>
+              <h3>紧凑、正常、宽松，<br><span>三档键盘密度。</span></h3>
+              <p>顶部提供手机宽度实时预览，调一档密度或开关 Emoji 候选、上滑符号、右侧展开按钮，立刻就能试打确认。</p>
+              <div class="pill-list" aria-label="支持调节的键盘选项">
+                <span>紧凑 / 正常 / 宽松</span><span>上滑符号</span><span>键位提示</span>
+              </div>
+            </div>
+            <div class="settings-phone">
+              <img src="./assets/settings-keyboard.webp" alt="双键 v1.9 键盘设置页实拍，展示实时预览键盘、紧凑正常宽松三档密度以及 Emoji 候选、上滑符号、键位提示开关" width="640" height="1392" loading="lazy">
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="practice" class="practice-section">
-      <div class="wrap"><div class="section-heading reveal"><p class="eyebrow">每一点熟悉，都算数</p><h2>打得顺。<br class="mobile-only"><span>也练得有趣。</span></h2><p class="section-intro">从一个字，到一篇文章。<br>把陌生的键位，练成自然的动作。</p></div>
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="eyebrow">每一点熟悉，都算数</p>
+          <h2>打得顺。<br class="mobile-only"><span>也练得有趣。</span></h2>
+          <p class="section-intro">从一个字，到一篇文章。<br>把陌生的键位，练成自然的动作。</p>
+        </div>
         <div class="practice-grid">
-          <article class="practice-card follow-card reveal"><div class="card-copy"><span class="card-eyebrow">跟打练习</span><h3>好文字。<br>也是好练习。</h3><p>逐字跟打，留意正确率与速度。<br>在一句一句的输入里，找到手感。</p></div><div class="phone-shell"><img src="./assets/practice.webp" alt="双键逐字跟打界面，展示古文练习、正确率和双拼键位提示" width="480" height="1050" loading="lazy"></div><div class="card-note"><span class="note-dot"></span> 逐字跟打 · 即时反馈</div></article>
-          <article class="practice-card game-card reveal"><div class="card-copy"><span class="card-eyebrow">双拼打砖块</span><h3>记住键位。<br><span>换一种玩法。</span></h3><p>跟着文字落键，在挑战中练习双拼。<br>让肌肉记忆，多一点乐趣。</p></div><div class="phone-shell"><img src="./assets/game.webp" alt="双拼打砖块界面，展示带有双拼编码的汉字方块与键盘" width="480" height="1050" loading="lazy"></div><div class="card-note"><span class="note-dot"></span> 趣味挑战 · 连击反馈</div></article>
+          <article class="practice-card follow-card reveal">
+            <div class="card-copy">
+              <span class="card-eyebrow">跟打练习</span>
+              <h3>好文字。<br>也是好练习。</h3>
+              <p>逐字跟打，留意正确率与速度。<br>在一句一句的输入里，找到手感。</p>
+            </div>
+            <div class="phone-shell">
+              <img src="./assets/practice.webp" alt="双键逐字跟打界面，展示古文练习、正确率和双拼键位提示" width="480" height="1050" loading="lazy">
+            </div>
+            <div class="card-note"><span class="note-dot"></span> 逐字跟打 · 即时反馈</div>
+          </article>
+          <article class="practice-card game-card reveal">
+            <div class="card-copy">
+              <span class="card-eyebrow">双拼打砖块</span>
+              <h3>记住键位。<br><span>换一种玩法。</span></h3>
+              <p>跟着文字落键，在挑战中练习双拼。<br>让肌肉记忆，多一点乐趣。</p>
+            </div>
+            <div class="phone-shell">
+              <img src="./assets/game.webp" alt="双拼打砖块界面，展示带有双拼编码的汉字方块与键盘" width="480" height="1050" loading="lazy">
+            </div>
+            <div class="card-note"><span class="note-dot"></span> 趣味挑战 · 连击反馈</div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="privacy-section"><div class="wrap reveal"><div class="lock-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="10" y="21" width="28" height="22" rx="7" stroke="currentColor" stroke-width="3"/><path d="M16 21v-9a8 8 0 0 1 16 0v9" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="31" r="2.5" fill="currentColor"/></svg></div><p class="eyebrow">离线输入，安心表达</p><h2>你的表达。<br><span>留在你的设备。</span></h2><p class="section-intro">输入与候选，离线完成。<br>日常输入无需开启「完全访问」，<br class="mobile-only">专心把想说的话，打出来。</p><a class="text-button" href="./privacy.html">了解键盘权限 <span aria-hidden="true">↗</span></a></div></section>
+    <section class="privacy-section">
+      <div class="wrap reveal">
+        <div class="lock-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="21" width="28" height="22" rx="7" stroke="currentColor" stroke-width="3"/><path d="M16 21v-9a8 8 0 0 1 16 0v9" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="31" r="2.5" fill="currentColor"/></svg>
+        </div>
+        <p class="eyebrow">离线输入，安心表达</p>
+        <h2>你的表达。<br><span>留在你的设备。</span></h2>
+        <p class="section-intro">输入与候选，离线完成。<br>日常输入无需开启「完全访问」，<br class="mobile-only">专心把想说的话，打出来。</p>
+        <a class="text-button" href="./privacy.html">了解键盘权限 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
 
-    <section class="film-section wrap reveal" aria-labelledby="film-title"><div class="film-banner"><img src="./assets/film-poster.webp" alt="紫色立体双拼键帽与双键品牌主视觉" width="1672" height="940" loading="lazy"><div class="film-overlay"><p class="eyebrow">20 秒，认识双键</p><h2 id="film-title">让顺手，<br>多一点喜欢。</h2><button class="film-play" data-film><span aria-hidden="true">▶</span> 播放宣传片</button></div></div></section>
+    <section class="film-section wrap reveal" aria-labelledby="film-title">
+      <div class="film-banner">
+        <img src="./assets/film-poster.webp" alt="紫色立体双拼键帽与双键品牌主视觉" width="1920" height="1079" loading="lazy">
+        <div class="film-overlay">
+          <p class="eyebrow">20 秒，认识双键</p>
+          <h2 id="film-title">让顺手，<br>多一点喜欢。</h2>
+          <button class="film-play" type="button" data-film><span aria-hidden="true">▶</span> 播放宣传片</button>
+        </div>
+      </div>
+    </section>
 
-    <section class="faq-section wrap" id="faq"><div class="faq-title reveal"><p class="eyebrow">开始之前</p><h2>你可能还想知道。</h2></div><div class="faq-list reveal">
-      <details><summary>第一次用双拼，可以从双键开始吗？<span aria-hidden="true">+</span></summary><p>可以先选择一种双拼方案，通过键位上的声母与韵母提示熟悉映射，再用逐字跟打巩固手感。建议先固定一种方案，慢慢形成自己的输入习惯。</p></details>
-      <details><summary>支持哪些双拼方案？<span aria-hidden="true">+</span></summary><p>支持小鹤双拼、微软双拼和搜狗双拼。可以在双键 App 中选择自己熟悉的方案，日常输入和练习使用同一套映射。</p></details>
-      <details><summary>如何在 iPhone 中启用双键？<span aria-hidden="true">+</span></summary><p>安装双键后，打开 iOS「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」，选择「双键」。随后在输入时长按地球键，即可切换到双键。</p></details>
-      <details><summary>需要开启「完全访问」吗？<span aria-hidden="true">+</span></summary><p>双拼输入、候选与触感可以离线使用，无需开启「完全访问」。系统键盘音受 iOS 权限限制，只有你主动使用这项功能时，才需要相应权限。</p></details>
-      <details><summary>可以在所有输入框中使用吗？<span aria-hidden="true">+</span></summary><p>启用后可以在支持第三方键盘的 App 中使用。密码等安全输入框会自动改用系统键盘，部分 App 也可能限制第三方键盘。</p></details>
-    </div></section>
+    <section class="faq-section wrap" id="faq">
+      <div class="faq-title reveal">
+        <p class="eyebrow">开始之前</p>
+        <h2>你可能还想知道。</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details><summary>第一次用双拼，可以从双键开始吗？<span aria-hidden="true">+</span></summary><p>可以先选择一种双拼方案，通过键位上的声母与韵母提示熟悉映射，再用逐字跟打巩固手感。过渡期也可以随时切换回普通全拼，慢慢形成自己的输入习惯。</p></details>
+        <details><summary>支持哪些输入方案？<span aria-hidden="true">+</span></summary><p>支持小鹤双拼、微软双拼、搜狗双拼以及普通全拼。可以在双键 App 的设置中随时切换，日常输入和练习使用同一套映射。</p></details>
+        <details><summary>如何在 iPhone 中启用双键？<span aria-hidden="true">+</span></summary><p>安装双键后，打开 iOS「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」，选择「双键」。随后在输入时长按地球键，即可切换到双键。</p></details>
+        <details><summary>需要开启「完全访问」吗？<span aria-hidden="true">+</span></summary><p>双拼输入、候选与触感可以离线使用，无需开启「完全访问」。系统键盘音受 iOS 权限限制，只有你主动使用这项功能时，才需要相应权限。</p></details>
+        <details><summary>可以在所有输入框中使用吗？<span aria-hidden="true">+</span></summary><p>启用后可以在支持第三方键盘的 App 中使用。密码等安全输入框会自动改用系统键盘，部分 App 也可能限制第三方键盘。</p></details>
+      </div>
+    </section>
 
-    <section class="closing" id="start"><div class="wrap reveal"><span class="brand-symbol closing-icon" aria-hidden="true"><i>U</i><i>L</i></span><h2>下一句话。<br><span>从双键开始。</span></h2><p>双拼输入，个性皮肤，趣味练习。<br>把喜欢的键盘，变成顺手的习惯。</p><a class="button button-purple" href="https://apps.apple.com/cn/app/%E5%8F%8C%E9%94%AE-%E5%8F%8C%E6%8B%BC%E5%A5%BD%E4%B8%8A%E6%89%8B/id6803302251" target="_blank" rel="noopener noreferrer">在 App Store 下载 <span aria-hidden="true">↗</span></a><button class="text-button guide-link" data-guide>查看键盘启用指南 <span aria-hidden="true">↗</span></button><span class="closing-meta">为 iPhone 而设计 · iOS 双拼键盘</span></div></section>
+    <section class="closing" id="start">
+      <div class="wrap reveal">
+        <span class="brand-symbol closing-icon" aria-hidden="true"><i>U</i><i>L</i></span>
+        <h2>下一句话。<br><span>从双键开始。</span></h2>
+        <p>双拼与全拼输入，流光玻璃与经典皮肤，趣味练习。<br>把喜欢的键盘，变成顺手的习惯。</p>
+        <a class="button button-purple" href="https://apps.apple.com/cn/app/%E5%8F%8C%E9%94%AE-%E5%8F%8C%E6%8B%BC%E5%A5%BD%E4%B8%8A%E6%89%8B/id6803302251" target="_blank" rel="noopener noreferrer">在 App Store 下载 <span aria-hidden="true">↗</span></a>
+        <button class="text-button guide-link" type="button" data-guide>查看键盘启用指南 <span aria-hidden="true">↗</span></button>
+        <span class="closing-meta">为 iPhone 而设计 · iOS 双拼键盘</span>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer wrap"><a class="brand" href="#"><span class="brand-symbol" aria-hidden="true"><i>U</i><i>L</i></span><span>双键 <small>DUALKEY</small></span></a><p>双拼，顺手成习惯。</p><a href="./support.html">使用支持</a><a href="./privacy.html">隐私政策</a><span class="copyright">© 2026 双键</span></footer>
+  <footer class="footer wrap">
+    <a class="brand" href="#"><span class="brand-symbol" aria-hidden="true"><i>U</i><i>L</i></span><span>双键 <small>DUALKEY</small></span></a>
+    <p>双拼，顺手成习惯。</p>
+    <a href="./support.html">使用支持</a>
+    <a href="./privacy.html">隐私政策</a>
+    <span class="copyright">© 2026 双键</span>
+  </footer>
 
-  <dialog id="film-dialog" class="film-dialog" aria-label="双键宣传视频"><button class="dialog-close" aria-label="关闭视频">×</button><video controls playsinline preload="none" poster="/assets/film-poster.webp"><source src="./assets/dualkey-film.mp4" type="video/mp4">你的浏览器不支持视频播放。<a href="./assets/dualkey-film.mp4">下载宣传视频</a></video><p>双键 · 双拼，顺手成习惯。</p></dialog>
-  <dialog id="guide-dialog" class="guide-dialog" aria-labelledby="guide-title"><button class="dialog-close" aria-label="关闭使用指南">×</button><span class="brand-symbol" aria-hidden="true"><i>U</i><i>L</i></span><p class="eyebrow">让双键，来到指尖</p><h2 id="guide-title">三步，开始输入。</h2><ol><li><span>1</span><div><strong>安装后，添加键盘</strong><p>打开 iPhone「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」，选择「双键」。</p></div></li><li><span>2</span><div><strong>选择熟悉的双拼方案</strong><p>在双键 App 中选择小鹤、微软或搜狗双拼，并挑选喜欢的皮肤。</p></div></li><li><span>3</span><div><strong>长按地球键，切换到双键</strong><p>打开输入框，长按键盘上的地球键。在熟悉的 App 里，输入你的下一句话。</p></div></li></ol><p class="guide-note">日常输入无需开启「完全访问」。</p><button class="button button-dark guide-done">知道了，开始探索</button></dialog>
+  <dialog id="film-dialog" class="film-dialog" aria-label="双键宣传视频">
+    <button class="dialog-close" type="button" aria-label="关闭视频">×</button>
+    <video controls playsinline preload="none" poster="./assets/film-poster.webp">
+      <source src="./assets/dualkey-film.mp4" type="video/mp4">
+      你的浏览器不支持视频播放。<a href="./assets/dualkey-film.mp4">下载宣传视频</a>
+    </video>
+    <p>双键 · 双拼，顺手成习惯。</p>
+  </dialog>
+
+  <dialog id="guide-dialog" class="guide-dialog" aria-labelledby="guide-title">
+    <button class="dialog-close" type="button" aria-label="关闭使用指南">×</button>
+    <span class="brand-symbol" aria-hidden="true"><i>U</i><i>L</i></span>
+    <p class="eyebrow">让双键，来到指尖</p>
+    <h2 id="guide-title">三步，开始输入。</h2>
+    <ol>
+      <li><span>1</span><div><strong>安装后，添加键盘</strong><p>打开 iPhone「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」，选择「双键」。</p></div></li>
+      <li><span>2</span><div><strong>选择方案与喜欢的外观</strong><p>在双键 App 中选择小鹤、微软、搜狗双拼或普通全拼，并挑选流光玻璃等皮肤与布局密度。</p></div></li>
+      <li><span>3</span><div><strong>长按地球键，切换到双键</strong><p>打开输入框，长按键盘上的地球键。在熟悉的 App 里，输入你的下一句话。</p></div></li>
+    </ol>
+    <p class="guide-note">日常输入无需开启「完全访问」。</p>
+    <button class="button button-dark guide-done" type="button">知道了，开始探索</button>
+  </dialog>
 </body>
 </html>
