@@ -2537,3 +2537,33 @@ dialog::backdrop {
     transform: none;
   }
 }
+
+.workbench-entry, .board-link {
+  color: var(--purple-deep);
+  font-weight: 600;
+}
+
+.board-link {
+  display: inline-block;
+  margin: 16px 0;
+  padding: 12px 18px;
+  background: rgba(255, 255, 255, .65);
+  border-radius: 24px;
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .nav .nav-links {
+    display: flex;
+    font-size: 12px;
+  }
+  .nav .nav-links a:not(:first-child, .workbench-entry) {
+    display: none;
+  }
+}
+
+@media (max-width: 375px) {
+  .nav.wrap .nav-links a:not(.workbench-entry) {
+    display: none;
+  }
+}
