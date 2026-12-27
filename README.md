@@ -19,6 +19,7 @@
 网站使用静态 HTML、CSS 和 JavaScript，不需要安装依赖或构建。
 
 - `site/index.html`：产品介绍、双拼演示、皮肤切换及视频。
+- `site/workbench.html`、`site/workbench.css`、`site/workbench*.js`：只读工作台、公开快照、筛选与汇总。
 - `site/privacy.html`：隐私政策。
 - `site/support.html`：使用指南、常见问题及联系方式。
 - `site/style.css` / `site/documents.css`：共享视觉、响应式与文档样式。
@@ -34,6 +35,23 @@ python3 -m http.server 8000 --directory site
 ```
 
 打开 `http://localhost:8000`。修改脚本后可运行 `node --check site/script.js`；提交前运行 `git diff --check`。浏览器检查应覆盖手机与桌面布局、图片比例、五套皮肤、双拼演示、视频关闭暂停、启用指南及两个文档页。
+
+## 工作台维护
+
+通过 HTTP 打开 [本地工作台](http://localhost:8000/workbench.html)。站内只读，搜索和筛选只在当前页面执行。讨论统一前往[公开 Issue 列表](https://github.com/zylcold/dualkey-site/issues?q=is%3Aissue)。页面没有提交表单、草稿存储或 GitHub 凭据，也不会在访客打开页面时拉取 GitHub 数据。
+
+1. 维护者核对公开 Issue 与评论，包括已关闭及重开的条目。按编号去重，去掉个人信息、原始日志和无关机器人消息。仅有内部证据的事项不得进入公开快照。
+2. 更新 `site/workbench-data.js`。保留八个关注主题，功能背景可引用官网和商店资料。评论与动态只从公开 Issue 整理。用 `issue` 和可选 `pr` 记录官网仓库的真实编号，`updates` 按时间倒序记录北京时间日期、评论数字 ID 和脱敏摘要。没有评论可省略数组。撤回或失效的信息及时修正。
+3. 区分 `version` 参考版本与 `target` 计划版本。没有公开证据时，进度、验收与审核影响填写「待确认」。关闭 Issue 本身不能证明通过验收。更新快照日期 `snapshot`。工作台按任务字段与评论摘要中的有效 `risk`、`dependency`、`next` 自动汇总风险、依赖和下一步。解决后移除对应活动字段。
+4. 运行下列检查，再在手机和桌面宽度验证组合筛选、空结果、重置、详情、方案对比、Esc 关闭及来源链接。核实公开范围后按仓库流程审阅发布。
+
+```sh
+for file in site/*.js; do node --check "$file" || exit 1; done
+node --test tests/workbench.test.mjs
+git diff --check
+```
+
+测试使用支持自动识别 ES 模块的 Node.js（22.7+）。静态发布目录仍为 `site/`，无需打包。
 
 ## 发布
 
