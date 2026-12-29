@@ -121,7 +121,7 @@ const skins = {
   },
   night: {
     name: '夜航',
-    badge: 'v1.9 实拍皮肤',
+    badge: '实拍皮肤',
     caption: '深海靛蓝搭配克制高光，夜晚打字安静不刺眼。',
     src: './assets/keyboard-night.webp',
     width: 960,
@@ -132,7 +132,7 @@ const skins = {
   },
   cyber: {
     name: '赛博霓虹',
-    badge: 'v1.9 实拍皮肤',
+    badge: '实拍皮肤',
     caption: '暗夜键帽镶以冷青微光，功能键带有一抹暗紫层次。',
     src: './assets/keyboard-cyber.webp',
     width: 960,
