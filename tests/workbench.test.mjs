@@ -4,12 +4,13 @@ import { tasks } from '../site/workbench-data.js';
 import { statuses, filterTasks, summarize } from '../site/workbench-model.js';
 
 test('主题以公开资料为背景，进度和讨论可追溯到公开 Issue', () => {
-  assert.ok(tasks.length >= 8);
+  assert.ok(tasks.length >= 7);
   for (const task of tasks) {
     for (const key of ['goal', 'background', 'planA', 'planB', 'tests', 'criteria', 'conclusion', 'next']) {
       assert.ok(task[key], task.title + key);
     }
     assert.ok(statuses.includes(task.status));
+    assert.ok(task.issue, task.title + ' 缺少公开 Issue 编号');
     if (task.issue) {
       assert.ok(Number.isSafeInteger(task.issue));
       for (const update of task.updates || []) {

@@ -1,4 +1,4 @@
-export const statuses = ['待处理', '进行中', '待验证', '已完成', '暂缓', '待确认'];
+export const statuses = ['待处理', '进行中', '待验证', '已完成', '暂缓', '暂无计划', '待确认'];
 export const labels = {
   title: '任务名称', module: '模块', type: '类型', version: '参考版本', target: '计划版本',
   priority: '优先级', status: '状态', review: '审核影响', acceptance: '验收结果',
@@ -24,7 +24,7 @@ export function summarize(task) {
   if (task.priority === 'P0') risks.push('优先级为 P0，需优先排查');
   if (task.status === '已完成' && task.acceptance === '待确认') risks.push('缺少验收结论');
   if (task.target === '待确认') needs.push('计划版本待确认');
-  if (!task.issue) needs.push('尚未关联公开 Issue');
+  if (!task.issue && !['已完成', '暂无计划'].includes(task.status)) needs.push('尚未关联公开 Issue');
   if (task.decision === '待确认') needs.push('方案待确认');
   if (task.next) steps.push(task.next);
   if (task.acceptance === '未通过') steps.push('根据失败用例复测');

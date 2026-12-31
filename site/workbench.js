@@ -155,7 +155,7 @@ function summary(task) {
 function detail(task) {
   const field = key => group('field', element('strong', labels[key]), element('p', task[key] || '待补充'));
   const nodes = [
-    element('p', [task.issue ? '公开 Issue' : '关注主题', task.module, task.type === 'Issue' ? '' : task.type, task.status].filter(Boolean).join(' · '), 'kicker'),
+    element('p', [task.issue ? '公开 Issue' : task.status === '暂无计划' ? '不规划建议' : '已完成更新', task.module, task.type === 'Issue' ? '' : task.type, task.status].filter(Boolean).join(' · '), 'kicker'),
   ];
   if (task.issue) {
     const url = repo + '/issues/' + task.issue;
@@ -167,7 +167,12 @@ function detail(task) {
         group('update', link(update.date + ' ↗', url + '#issuecomment-' + update.comment), element('p', update.text)))));
     }
   } else {
-    nodes.push(element('p', '暂无关联的公开 Issue。以下为参考资料和讨论建议，计划与验收待确认。', 'notice'));
+    const notice = task.status === '暂无计划'
+      ? '该建议暂无实现计划，以下为结论记录。'
+      : task.status === '已完成'
+        ? '本条按公开版本记录与公开 Issue 整理，具体以公开版本说明为准。'
+        : '暂无关联的公开 Issue。以下为参考资料和讨论建议，计划与验收待确认。';
+    nodes.push(element('p', notice, 'notice'));
   }
   nodes.push(
     group('facts', ...['version', 'target', 'priority', 'review', 'acceptance'].map(field)),
